@@ -4,7 +4,7 @@ set -eo pipefail
 
 nodes=(141.61.54.180 141.61.54.176 141.61.54.172 141.61.54.168
        141.61.54.220 141.61.54.216 141.61.54.212 141.61.54.208)
-repo=${REPO_DIR:-/mnt/share/w30088651/DeepGEMM-Ascend}
+repo=${REPO_DIR:-/mnt/share/t00953803/DeepGEMM-Ascend}
 logs=${LOG_DIR:-$repo/ep64_logs}
 container=${CONTAINER_NAME:-deepep_test}
 cann=${CANN_ENV:-/usr/local/Ascend/cann-9.3.0.P257/set_env.sh}
